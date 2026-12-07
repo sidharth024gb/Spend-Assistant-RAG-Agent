@@ -1,0 +1,5 @@
+Vendor: Greenleaf Catering
+Date: 2025-09-03
+Amount: 310.00
+Currency: GBP
+Description: Monthly team meeting refreshments

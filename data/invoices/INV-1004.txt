@@ -1,0 +1,6 @@
+Vendor: Apex Facilities
+Date: 18-Mar-2025
+Amount: 890.00
+Currency: GBP
+Invoice Number: AP-7781
+Description: Quarterly office maintenance

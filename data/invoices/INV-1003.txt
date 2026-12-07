@@ -1,0 +1,6 @@
+Vendor: Greenleaf Catering
+Date: 2025-03-18
+Amount: 675.50
+Currency: GBP
+Invoice Number: GL-318
+Description: Staff training day catering

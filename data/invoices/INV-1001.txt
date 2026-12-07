@@ -1,0 +1,6 @@
+Vendor: Northstar Office Supplies
+Date: 2025-01-15
+Amount: 1250.00
+Currency: GBP
+Invoice Number: INV-1001
+Description: Office desks and ergonomic chairs

@@ -1,0 +1,6 @@
+Vendor: Orbit Travel
+Date: 07/04/2025
+Amount: 980.00
+Currency: EUR
+Invoice Number: ORB-440
+Description: Employee travel bookings for client workshop

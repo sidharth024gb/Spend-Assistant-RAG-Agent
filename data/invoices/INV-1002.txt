@@ -1,0 +1,6 @@
+Vendor: Brightline Software
+Date: 02/02/2025
+Amount: 2400.00
+Currency: GBP
+Invoice Number: BL-2025-022
+Description: Annual project management software licence

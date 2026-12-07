@@ -1,0 +1,6 @@
+Vendor: Harbour Printworks
+Date: 11 June 2025
+Amount: 415.75
+Currency: GBP
+Invoice Number: HP-611
+Description: Printed onboarding and training materials
